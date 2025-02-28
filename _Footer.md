@@ -1,0 +1,1 @@
+[Homeに戻る](https://github.com/gottsu2023/TouhouGameLauncher-Python-/wiki)
