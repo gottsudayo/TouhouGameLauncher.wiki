@@ -4,3 +4,4 @@ Wikiへようこそ！ここでは日本語しか取り扱っていませんの�
 ※只今作成中のため、内容が抜けております。ご了承ください。
 
 ページ作成予定リスト：
+[使い方（F＆Qあり）](https://github.com/gottsu2023/TouhouGameLauncher-Python-/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%EF%BC%88F%EF%BC%86Q%E3%81%82%E3%82%8A%EF%BC%89)
