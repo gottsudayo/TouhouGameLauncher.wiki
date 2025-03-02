@@ -30,7 +30,7 @@ A. ver2.0.0に追加された「設定」を使えばできます。
 3. 「追加」をクリックし、ディレクトリを選択してください。  
 4. 「参照ディレクトリ設定」ウィンドウを閉じて、「設定ウィンドウ」の「設定を保存」をクリックすると設定が完了します。
 
-# Q10. 【After ver2.0.0】I want to change language to English. What will I do?  
+# Q10. 【After ver2.0.0】I want to change language to English. What can I do?  
 A. After ver2.0.0 software is supported English. You can change language to English from ”Language” tab.  
 Procedure：  
 1. Click ”Language” on tab bar.  
