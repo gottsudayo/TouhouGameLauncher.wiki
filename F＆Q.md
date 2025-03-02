@@ -20,4 +20,20 @@ A. 「\」は技術上の問題で表示名に利用できません。この文�
 A. そのバグは2025/03/01（土）20:30頃に配布したver1.2.0で修正済みです。新しいバージョンをダウンロードしてください。
 
 # Q8. 【ver1.1.0以降】アップデートしてdata.jsonを引き継ぎたいんだけど、どうすればいい？
-A. アップデートしたいならそのままdata.jsonをアップデート後のフォルダに上書きして大丈夫です。
+A. **ver1.2.1以前とver2.0.0以降のdata.jsonを必ず分けてください。**分けないと、プログラム内でエラーが発生します。
+
+# Q9. 【ver2.0.0以降】検索するディレクトリを増やしたい。どうすればいい？
+A. ver2.0.0に追加された「設定」を使えばできます。  
+手順：  
+1. 上のタブの「ファイル」をクリックし、「設定」をクリックします。  
+2. 「設定」ウィンドウが開くので、「参照ディレクトリ設定」を開きます。  
+3. 「追加」をクリックし、ディレクトリを選択してください。  
+4. 「参照ディレクトリ設定」ウィンドウを閉じて、「設定ウィンドウ」の「設定を保存」をクリックすると設定が完了します。
+
+# Q10. 【After ver2.0.0】I want to change language to English. What will I do?  
+A. After ver2.0.0 software is supported English. You can change language to English from ”Language” tab.  
+Procedure：  
+1. Click ”Language” on tab bar.  
+2. Click ”English”.  
+3. Wait.  
+4. This changed language to English!  
