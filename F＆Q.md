@@ -31,9 +31,17 @@ A. ver2.0.0に追加された「設定」を使えばできます。
 4. 「参照ディレクトリ設定」ウィンドウを閉じて、「設定ウィンドウ」の「設定を保存」をクリックすると設定が完了します。
 
 # Q10. 【After ver2.0.0】I want to change language to English. What can I do?  
-A. After ver2.0.0 software is supported English. You can change language to English from ”Language” tab.  
+A. After ver2.0.0 software is supported English. You can change language to English from ”Languages” tab.  
 Procedure：  
 1. Click ”Language” on tab bar.  
 2. Click ”English”.  
 3. Wait.  
 4. This changed language to English!  
+
+# Q11. 【ver2.0.2 이후】언어를 한국어로 변경하고 싶습니다. 어떻게 해야 하나요?
+A. ver2.0.2 이후 소프트웨어는 한국어을 지원합니다. "Languages" 탭에서 언어를 한국어로 변경할 수 있습니다.
+절차:
+1. 탭 바에서 "Languages"를 클릭합니다.
+2. "한국어"를 클릭합니다.
+3. 기다립니다.
+4. 이렇게 하면 언어가 한국어로 변경됩니다.
