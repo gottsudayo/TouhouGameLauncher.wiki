@@ -8,7 +8,7 @@ WindowsセキュリティとはWindowsをウィルスや怪しい情報から守
 **※くれぐれも自己責任で操作を行ってください。**  
 ※Windows8.1以前の手順は割愛しております。ご了承ください。  
 ## Windows10
-1.ランチャーのexeファイルを右クリックし、「その他のオプションを確認する」＞「WindowsDefenderでスキャンする」の順でクリックします。  
+1.ランチャーのexeファイルを右クリックし、「WindowsDefenderでスキャンする」をクリックします。  
 ![起動エラー1](https://github.com/user-attachments/assets/ba2b80b7-181d-4100-a83e-a3144d2bcbf0)  
 2.「Trojan:Win32/Wacatac.H!ml」をクリックします。  
 （ここの表記は機種によって若干変わる可能性があります。）  
@@ -21,7 +21,7 @@ WindowsセキュリティとはWindowsをウィルスや怪しい情報から守
 ## Windows11  
 ※Windows11版Windowsセキュリティは検出速度が速すぎてすぐ消されてしまう為、ダウンロードの前にリアルタイム保護をオフにすることをお勧めいたします。  
 リアルタイム保護のオフは自己責任でお願いします。  
-1.ランチャーのexeファイルを右クリックし、「WindowsDefenderでスキャンする…」をクリックします。  
+1.ランチャーのexeファイルを右クリックし、「その他のオプションを確認する」＞「WindowsDefenderでスキャンする…」の順でクリックします。  
 ![スクリーンショット 2025-03-06 201623](https://github.com/user-attachments/assets/452f3ede-535b-4d3d-b8e9-c7710547c9ce)  
 2.「Trojan:Win32/Wacatac.B!ml　重大」をクリックします。  
 （ここの表記は機種によって若干変わる可能性があります。）  
