@@ -45,3 +45,6 @@ A. ver2.0.2 이후 소프트웨어는 한국어을 지원합니다. "Languages" 
 2. "한국어"를 클릭합니다.
 3. 기다립니다.
 4. 이렇게 하면 언어가 한국어로 변경됩니다.
+
+# Q12. Windowsセキュリティ（旧WindowsDefender）によってアプリ起動を妨げられる。どうすればいい？
+A. こちらの対処法については長い為、[別ページ](https://github.com/gottsudayo/TouhouGameLauncher-Python-/wiki/F%EF%BC%86Q%EF%BC%9AWindows%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%EF%BC%88%E6%97%A7WindowsDefender%EF%BC%89%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E3%82%A2%E3%83%97%E3%83%AA%E8%B5%B7%E5%8B%95%E3%82%92%E5%A6%A8%E3%81%92%E3%82%89%E3%82%8C%E3%82%8B%E5%95%8F%E9%A1%8C%E3%81%AE%E5%AF%BE%E5%87%A6%E6%B3%95)にまとめております。
