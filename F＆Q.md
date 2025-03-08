@@ -48,3 +48,6 @@ A. ver2.0.2 이후 소프트웨어는 한국어을 지원합니다. "Languages" 
 
 # Q12. Windowsセキュリティ（旧WindowsDefender）によってアプリ起動を妨げられる。どうすればいい？
 A. こちらの対処法については長い為、[別ページ](https://github.com/gottsudayo/TouhouGameLauncher-Python-/wiki/F%EF%BC%86Q%EF%BC%9AWindows%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%EF%BC%88%E6%97%A7WindowsDefender%EF%BC%89%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E3%82%A2%E3%83%97%E3%83%AA%E8%B5%B7%E5%8B%95%E3%82%92%E5%A6%A8%E3%81%92%E3%82%89%E3%82%8C%E3%82%8B%E5%95%8F%E9%A1%8C%E3%81%AE%E5%AF%BE%E5%87%A6%E6%B3%95)にまとめております。
+
+# Q13. ファイルをダウンロードする際に「不審なファイル」や「ウィルスに感染しています」という表示が出る。本当に大丈夫か。  
+A. 私の環境でも下の画像のように表示が出ます。私はソースコードの通り、ウィルスを作った覚えはない（また、ウィルスを作れるようなスキルを持っていない）ので、無視して進んで大丈夫です。万が一心配な方は一度私に[お問い合わせ](https://github.com/gottsudayo/TouhouGameLauncher/wiki/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B)ください。  
