@@ -5,7 +5,8 @@
 * language.jsonが更新されました。  
 * language.jsonの識別機能が追加されました。  
 * language.jsonをカスタマイズできるようになりました。  
-※1：ウイルス扱いは未だに続いています。WindowsDefenderの設定については[このページ](https://github.com/gottsudayo/TouhouGameLauncher/wiki/F%EF%BC%86Q%EF%BC%9A%E3%80%90%E8%87%AA%E5%B7%B1%E8%B2%AC%E4%BB%BB%E3%81%A7%EF%BC%81%E3%80%91Windows%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%EF%BC%88%E6%97%A7WindowsDefender%EF%BC%89%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E3%82%A2%E3%83%97%E3%83%AA%E8%B5%B7%E5%8B%95%E3%82%92%E5%A6%A8%E3%81%92%E3%82%89%E3%82%8C%E3%82%8B%E5%95%8F%E9%A1%8C%E3%81%AE%E5%AF%BE%E5%87%A6%E6%B3%95)をご覧ください。
+※1：ウイルス扱いは未だに続いています。WindowsDefenderの設定については[このページ](https://github.com/gottsudayo/TouhouGameLauncher/wiki/F%EF%BC%86Q%EF%BC%9A%E3%80%90%E8%87%AA%E5%B7%B1%E8%B2%AC%E4%BB%BB%E3%81%A7%EF%BC%81%E3%80%91Windows%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%EF%BC%88%E6%97%A7WindowsDefender%EF%BC%89%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E3%82%A2%E3%83%97%E3%83%AA%E8%B5%B7%E5%8B%95%E3%82%92%E5%A6%A8%E3%81%92%E3%82%89%E3%82%8C%E3%82%8B%E5%95%8F%E9%A1%8C%E3%81%AE%E5%AF%BE%E5%87%A6%E6%B3%95)をご覧ください。  
+※2：exeに梱包されているREADMEファイルを新しくしましたので、ご確認ください。
 ## ver2.1.1 リリース日：2025/03/08（土）17:30頃  
 * ソースコードから韓国語の文字を完全に消しました。  
 * ↑により、言語パッケージ（language.json）が新しくなりました。（以前の言語パッケージは使用できないので注意）  
