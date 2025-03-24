@@ -1,5 +1,6 @@
 [Homeに戻る](https://github.com/gottsu2023/TouhouGameLauncher-Python-/wiki)  
 [Downloads（Github）](https://github.com/gottsudayo/TouhouGameLauncherDownloadEXE)
+[マニュアル（web版）](https://touhougamelauncher-manual.netlify.app/)
 
 [製作者のYouTube（本垢）](https://www.youtube.com/@gottsudayo)  
 [製作者のYouTube（サブ垢）](https://www.youtube.com/@gottsudayo-python)  
